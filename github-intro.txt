@@ -1,0 +1,16 @@
+# Hi there, I'm Ahmad Ali 👋
+
+I'm a **Frontend Web Developer** passionate about building clean, responsive, and user-friendly websites.
+
+### 🛠️ Tech Stack & Tools
+* **Frontend:** HTML5, CSS3, JavaScript (ES6+)
+* **Design:** Responsive Web Design, Flexbox, CSS Grid
+* **Tools:** Git, GitHub, GitHub Desktop, VS Code
+
+### 🌱 What I'm Working On
+* Building responsive web interfaces and interactive JavaScript projects.
+* Documenting my daily coding journey right here on GitHub.
+
+### 📫 Connect With Me
+* **GitHub:** [@codewith-ahmadali](https://github.com)
+* **LinkedIn:** [Add your LinkedIn link here]
