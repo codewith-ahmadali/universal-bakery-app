@@ -13,7 +13,7 @@ body{
 }
 
 body,.navigation-bar,.icon-box,.footer-info,.lists-navigation,.product-lists article,.product-lists,.product-lists img{
-    border: 6px double rgb(67, 57, 45)
+    border: 2px double rgb(67, 57, 45)
 }
 
 .navigation-bar{
