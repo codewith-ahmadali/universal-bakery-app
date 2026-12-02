@@ -417,7 +417,7 @@ body,.navigation-bar,.icon-box,.footer-info,.lists-navigation,.product-lists art
     flex: 1 1 0;
     gap:20px;
     margin-top: 20px;
-    border-radius: 20px 20px 0 0;
+    border-radius: 25px 25px 0 0;
     justify-content: space-around;
     background-image:linear-gradient(to right , rgb(229, 149, 52),rgb(228, 212, 192));
     padding-bottom: 20px;
