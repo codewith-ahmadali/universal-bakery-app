@@ -4,7 +4,7 @@
 }
 
 body{
-    background-color: rgb(205, 148, 78);
+    background-image: linear-gradient(to right , rgb(229, 149, 52),rgb(228, 212, 192));
     max-width: 1400px;
     min-height: 100vh;
     display: flex;
