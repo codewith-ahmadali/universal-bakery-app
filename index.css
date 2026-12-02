@@ -79,7 +79,7 @@ body,.navigation-bar,.icon-box,.footer-info,.lists-navigation,
     position: relative;;
 }
 
-.lists-navigation a{
+.lists-navigation a,.showBtn,.hideBtn,.basketLink{
     text-decoration: none;
     min-width: 140px;
     text-align: center;
@@ -120,7 +120,7 @@ body,.navigation-bar,.icon-box,.footer-info,.lists-navigation,
     background-position: center right;
     background-blend-mode:color-burn;
     background-repeat: no-repeat;
-    min-height: 500px;
+    min-height: 550px;
     height: auto;
 }
 
@@ -164,7 +164,7 @@ body,.navigation-bar,.icon-box,.footer-info,.lists-navigation,
     gap:10px;
 }
 
-.lists-navigation a{
+.lists-navigation a,.hideBtn,.showBtn,.basketLink{
     padding: 5px;
 }
 
@@ -258,7 +258,7 @@ body,.navigation-bar,.icon-box,.footer-info,.lists-navigation,
     padding: 30px;
 }
 
-.lists-navigation a{
+.lists-navigation a,.hideBtn,.showBtn,.basketLink{
     min-width: 170px;
     margin: 5px;
     padding: 10px;
@@ -436,6 +436,7 @@ body,.navigation-bar,.icon-box,.footer-info,.lists-navigation,
     flex-direction: column;
     background-color: rgb(167, 107, 34);
     padding: 15px;
+    align-items: center;
 }
 
 .product-lists data{
@@ -444,6 +445,7 @@ body,.navigation-bar,.icon-box,.footer-info,.lists-navigation,
     padding: 5px;
     border: 2px solid black;
     border-radius: 10px;
+    min-width: 70%;
 }
 
 article img{
@@ -499,6 +501,7 @@ article img{
 
 .checkout{
     display:flex;
+    align-self: center;
     flex-direction: column;
     gap: 20px;
     border:4px double rgb(117, 80, 34);
@@ -506,15 +509,19 @@ article img{
     padding: 10px;
     margin:20px auto;
     background-color: rgb(245, 168, 73);
-    width:60%;
-    height: auto;
-    min-height: 100px;
+    width:80%;
+    height: fit-content;
+    min-height: 40%;
+    position: absolute;
+    top:10%;     
 }
 
 .checkout-button{
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-around;
-    flex: 1 1 0;    
+    margin-bottom: 20px;
+    margin-top: auto;
 }
 
 .checkout-button button{
@@ -522,14 +529,70 @@ article img{
     color: rgb(59, 41, 19);
     border: 2px solid rgb(61, 42, 17);
     text-align: center;
+    font-size:medium;
+    font-weight: bold;
     border-radius: 15px;
-    height: fit-content;
+    max-height: max-content;
     align-self: flex-end;
     padding: 5px;
 }
 
 .basket-box{
-    color: rgb(85, 62, 34);
+    color: rgb(177, 140, 95);
     text-align: center;
+    padding: 20px;
+    margin: 0;
+    background-color: rgb(44, 27, 7);
+    border-radius: 20px 20px 0 0 ;
+}
+
+.checkOutBg{
+    position: fixed;
+    inset: 0;
+    display:flex;
+    justify-content: center;
+    visibility: hidden;
+}
+
+.checkOutBg.show{
+    visibility: visible;
+    backdrop-filter: blur(6px);
+}
+
+.checkout p{
+    background-color: rgb(232, 136, 19);
     padding: 5px;
+    margin-bottom: 10px;
+    align-self: center;
+    text-align: center;
+}
+
+.listWrapper{
+    visibility: hidden;
+    margin: 10px;
+    padding: 5px;
+    background-color: bisque;
+}
+
+.listWrapper.show{
+    visibility: visible;
+}
+
+.showBtn{
+    position: fixed;
+    visibility: visible;
+    right:10vw;
+    bottom: 10vh;
+    font-size: large;
+    font-weight: bold;
+    background-color: rgb(218, 144, 53);
+    color: #2e1e0a;
+    border: 2px double rgb(51, 35, 15);
+    border-radius: 35%;
+    padding: 15px;
+    opacity: 80%;
+}
+
+.showBtn.hide{
+    visibility: hidden;
 }
