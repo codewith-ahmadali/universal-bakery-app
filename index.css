@@ -516,6 +516,10 @@ article img{
     top:10%;     
 }
 
+#basketReal{
+    position: relative;
+}
+
 .checkout-button{
     display: flex;
     flex-wrap: wrap;
@@ -595,4 +599,19 @@ article img{
 
 .showBtn.hide{
     visibility: hidden;
+}
+
+button {
+  cursor: pointer;
+  transition: transform 0.1s ease, background-color 0.2s ease;
+}
+
+/* Hover effect (optional) */
+button:hover {
+  opacity: 0.9;
+}
+
+/* Click reaction */
+button:active {
+  transform: scale(0.96); /* Shrinks slightly to 96% size when pressed */
 }
