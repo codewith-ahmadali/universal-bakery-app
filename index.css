@@ -12,8 +12,7 @@ body{
     margin: auto;
 }
 
-body,.navigation-bar,.icon-box,.footer-info,.lists-navigation,
-.product-lists,.product-lists article,.product-lists img{
+body,.navigation-bar,.icon-box,.footer-info,.lists-navigation,.product-lists article,.product-lists,.product-lists img{
     border: 6px double rgb(67, 57, 45)
 }
 
@@ -417,17 +416,24 @@ body,.navigation-bar,.icon-box,.footer-info,.lists-navigation,
     flex-wrap: wrap;
     flex: 1 1 0;
     gap:20px;
+    margin-top: 20px;
+    border-radius: 20px 20px 0 0;
     justify-content: space-around;
     background-image:linear-gradient(to right , rgb(229, 149, 52),rgb(228, 212, 192));
     padding-bottom: 20px;
+    margin: 5px;
 }
 
 .product-lists h2{
     width: 100%;
     text-align: center;
-    color: brown;
+    background-color: rgb(43, 28, 9);
+    color: rgb(210, 149, 74);
+    font-weight: bold;
     border: 2px solid rgb(71, 51, 28);
-    border-radius: 20px;
+    padding: 20px;
+    line-break: loose;
+    border-radius: 20px 20px 0 0;
     margin: 0 auto;
 }
 
